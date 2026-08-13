@@ -1,0 +1,9 @@
+{
+  "model": "delpot/steganograph-ia-detector",
+  "revision": "b395557b96de82e5aaf97206054af416d657655a",
+  "license": "MIT",
+  "source_sha256": "2f27de34eb5eebc250920e4ecbc471a7b8913d07c20b53f5d63fc0e41104a812",
+  "onnx_bytes": 343327514,
+  "onnx_sha256": "d81abb53583736e94e69d4c529df0c4cfabb25883c3c43b2072f396d74792254",
+  "maximum_absolute_logit_error": 0.000002086162567138672
+}

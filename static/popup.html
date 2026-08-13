@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LocalLens</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand-mark" aria-hidden="true"><span></span></div>
+        <div class="brand-copy"><h1>LocalLens</h1><p>On-device AI image filter</p></div>
+        <label class="switch" aria-label="Turn LocalLens on or off">
+          <input id="enabled" type="checkbox">
+          <span class="switch-track"><span class="switch-knob"></span></span>
+        </label>
+      </header>
+
+      <section class="confidence-card">
+        <div class="label-row">
+          <label for="threshold">Blur confidence</label>
+          <output id="threshold-value" for="threshold">65%</output>
+        </div>
+        <input id="threshold" type="range" min="50" max="95" step="1" value="65">
+        <div class="range-labels"><span>More coverage</span><span>More certain</span></div>
+      </section>
+
+      <section class="status-card" aria-live="polite">
+        <div><strong id="scanned">0</strong><span>scanned</span></div>
+        <div><strong id="blurred">0</strong><span>blurred</span></div>
+        <div class="engine"><i></i><span id="engine">Local engine</span></div>
+      </section>
+
+      <footer>
+        <span><span class="lock">◆</span> Images never leave this browser</span>
+        <a href="https://x.com/adilzhanovt" target="_blank" rel="noopener noreferrer">Made by Takhir Adilzhanov · Follow on X ↗</a>
+      </footer>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

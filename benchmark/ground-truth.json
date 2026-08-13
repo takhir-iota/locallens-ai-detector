@@ -1,0 +1,21 @@
+{
+  "name": "LocalLens showcase benchmark v1",
+  "purpose": "A transparent demonstration set, not a substitute for an independent benchmark.",
+  "labels_are_not_loaded_by_the_demo_page": true,
+  "threshold": 0.65,
+  "samples": [
+    { "file": "frame-01.jpg", "label": "ai", "source": "wkaandemir/ai-image-detector example_fake_1", "transform": "resize and JPEG recompression" },
+    { "file": "frame-02.jpg", "label": "ai", "source": "wkaandemir/ai-image-detector example_fake_2", "transform": "resize and JPEG recompression" },
+    { "file": "frame-03.jpg", "label": "ai", "source": "wkaandemir/ai-image-detector example_fake_1", "transform": "center crop and JPEG recompression" },
+    { "file": "frame-04.jpg", "label": "ai", "source": "wkaandemir/ai-image-detector example_fake_2", "transform": "horizontal flip and JPEG recompression" },
+    { "file": "frame-05.jpg", "label": "ai", "source": "wkaandemir/ai-image-detector example_fake_1", "transform": "alternate crop and JPEG recompression" },
+    { "file": "frame-06.jpg", "label": "ai", "source": "wkaandemir/ai-image-detector example_fake_2", "transform": "alternate crop and JPEG recompression" },
+    { "file": "frame-07.jpg", "label": "real", "source": "wkaandemir/ai-image-detector example_real_1", "transform": "resize and JPEG recompression" },
+    { "file": "frame-08.jpg", "label": "real", "source": "wkaandemir/ai-image-detector example_real_2", "transform": "resize and JPEG recompression" },
+    { "file": "frame-09.jpg", "label": "real", "source": "Unsplash CDN asset 1500530855697-b586d89ba3ee", "source_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee", "photographer": "not identified in CDN metadata", "transform": "downloaded at 1400px" },
+    { "file": "frame-10.jpg", "label": "real", "source": "Unsplash CDN asset 1472214103451-9374bd1c798e", "source_url": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e", "photographer": "Robert Lukeman", "transform": "downloaded at 1400px" },
+    { "file": "frame-11.jpg", "label": "real", "source": "Unsplash CDN asset 1517841905240-472988babdf9", "source_url": "https://images.unsplash.com/photo-1517841905240-472988babdf9", "photographer": "not identified in CDN metadata", "transform": "downloaded at 1400px" },
+    { "file": "frame-12.jpg", "label": "real", "source": "Unsplash CDN asset 1481349518771-20055b2a7b24", "source_url": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24", "photographer": "not identified in CDN metadata", "transform": "downloaded at 1400px" }
+  ],
+  "asset_license_note": "Unsplash fixtures are redistributed under the Unsplash License and are not part of the MIT-licensed extension ZIP. Model-card examples retain their upstream terms."
+}

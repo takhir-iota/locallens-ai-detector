@@ -1,0 +1,32 @@
+{
+  "name": "locallens-ai-detector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fully local, offline AI-image detector for Chrome.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:lean": "BUILD_WITHOUT_MODEL=1 node scripts/build.mjs",
+    "check": "tsc --noEmit && vitest run",
+    "test": "vitest run",
+    "test:e2e": "node e2e/extension.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.27.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "@types/chrome": "0.2.5",
+    "@webgpu/types": "0.1.71",
+    "archiver": "7.0.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1",
+    "typescript": "5.8.3",
+    "vitest": "4.1.10"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

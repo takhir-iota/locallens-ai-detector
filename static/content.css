@@ -1,0 +1,37 @@
+.locallens-image {
+  transition: filter 320ms cubic-bezier(.2, .75, .2, 1), opacity 320ms ease !important;
+}
+
+.locallens-image.locallens-blurred {
+  filter: blur(var(--locallens-blur, 20px)) saturate(.7) !important;
+}
+
+.locallens-badge {
+  all: initial;
+  position: absolute;
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  box-sizing: border-box;
+  min-height: 22px;
+  padding: 4px 7px;
+  border-radius: 7px;
+  color: #fff;
+  background: rgba(13, 15, 18, .86);
+  border: 1px solid rgba(255, 255, 255, .16);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, .28);
+  backdrop-filter: blur(8px);
+  font: 700 10px/1.1 Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: .01em;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-3px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.locallens-badge.locallens-visible { opacity: 1; transform: translateY(0); }
+.locallens-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #8b949e; }
+.locallens-badge[data-verdict="ai"]::before { background: #e8ff77; box-shadow: 0 0 7px rgba(232,255,119,.75); }
+.locallens-badge[data-verdict="real"] { color: #ced3d8; }
+.locallens-badge[data-verdict="real"]::before { background: #69d48a; }

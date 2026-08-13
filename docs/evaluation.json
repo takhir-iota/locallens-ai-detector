@@ -1,0 +1,37 @@
+{
+  "threshold": {
+    "raw_ai_probability": 0.5,
+    "ui_score": 0.65
+  },
+  "author_reported": {
+    "count": 15000,
+    "balanced_test_set": true,
+    "accuracy": 0.923,
+    "real_recall": 0.99,
+    "ai_recall": 0.86,
+    "balanced_accuracy_from_rounded_recalls": 0.925
+  },
+  "independent_source_check": {
+    "count": 31,
+    "real_photos": 16,
+    "ai_images": 15,
+    "real_recall": 1.0,
+    "ai_recall": 0.6666666666666666,
+    "balanced_accuracy": 0.8333333333333333,
+    "sources": [
+      "user-supplied real-photo gallery",
+      "Lummi AI-image gallery"
+    ]
+  },
+  "combined_public_check": {
+    "count": 43,
+    "true_real": 17,
+    "false_ai": 5,
+    "true_ai": 16,
+    "false_real": 5,
+    "real_recall": 0.7727272727272727,
+    "ai_recall": 0.7619047619047619,
+    "balanced_accuracy": 0.7673160173160173
+  },
+  "note": "Public evidence only; the private bounty result is not guaranteed. No sample was used to train or tune the cutoff."
+}

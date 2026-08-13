@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An infinite-scroll, mixed-origin image gallery for demonstrating LocalLens.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23171715'/%3E%3Ccircle cx='30' cy='32' r='16' fill='none' stroke='%23bcff53' stroke-width='6'/%3E%3Ccircle cx='30' cy='32' r='5' fill='%23bcff53'/%3E%3C/svg%3E">
+    <title>Infinite Reference Library — LocalLens Benchmark</title>
+    <link rel="stylesheet" href="benchmark/benchmark.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top"><i></i>Index / 26</a>
+      <nav><span>Reference stream</span><a href="https://github.com/takhir-iota/locallens-ai-detector">Source</a></nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">Visual research archive · continuous feed</p>
+        <h1>Images worth<br><em>looking at twice.</em></h1>
+        <div class="hero-meta">
+          <p>A mixed collection of photography, illustration, and synthetic imagery. Scroll to load another set.</p>
+          <span><b id="image-count">0</b> references loaded</span>
+        </div>
+      </section>
+
+      <section id="gallery" class="gallery" aria-label="Infinite mixed image gallery"></section>
+      <div id="sentinel" class="sentinel"><span></span> Loading more references</div>
+    </main>
+
+    <footer>
+      <p>LocalLens benchmark page</p>
+      <p>Ground truth and provenance are published separately in <a href="benchmark/ground-truth.json">ground-truth.json</a>.</p>
+    </footer>
+    <script type="module" src="benchmark/benchmark.js"></script>
+  </body>
+</html>

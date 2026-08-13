@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+output/
+.playwright-cli/
+.model/
+.venv/
+.venv-model/
+*.log
+*.pyc
+__pycache__/
+.DS_Store
