@@ -2,9 +2,7 @@
 
 Local, offline AI-image detection for Chrome. No server, uploads, API, telemetry, or hash lookup.
 
-[![Play the LocalLens showcase](docs/media/benchmark-gallery.png)](docs/media/showcase.mp4)
-
-[Watch showcase (MP4, 21s)](docs/media/showcase.mp4)
+[▶ Watch the 21-second showcase](docs/media/showcase.mp4)
 
 [Live gallery](https://takhir-iota.github.io/locallens-ai-detector/) · [Release](https://github.com/takhir-iota/locallens-ai-detector/releases/latest)
 
