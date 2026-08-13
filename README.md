@@ -40,7 +40,7 @@ The exporter pins source weights by SHA-256 and checks PyTorch/ONNX parity. Pyth
 
 Model: [`delpot/steganograph-ia-detector`](https://huggingface.co/delpot/steganograph-ia-detector), MIT-declared ViT-B/16, revision `b395557b96de82e5aaf97206054af416d657655a`.
 
-At the 65% UI threshold: 83.33% balanced accuracy on an independent 31-image source check and 76.73% across the broader 43-image check. Private results are not guaranteed. [Details](docs/MODEL.md)
+At the 65% UI threshold: 83.33% balanced accuracy on an independent 31-image source check. Private results are not guaranteed. [Details](docs/MODEL.md)
 
 ## License
 

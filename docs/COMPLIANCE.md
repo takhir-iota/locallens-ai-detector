@@ -18,7 +18,7 @@ Snapshot target: “local AI challenge: AI image detector for Chrome,” Arbitru
 | No hashes/lookups/circumvention | Classification uses a normalized 224×224 pixel tensor only. URL-keyed cache avoids duplicate local inference; it contains model results calculated during that browsing session, not a benchmark database. |
 | Reproducible | Lockfile, pinned model revision and SHA, deterministic exporter, parity report, exact build/install/test commands. |
 | MIT open source | Root `LICENSE`; compatible model/runtime terms in `THIRD_PARTY_NOTICES.md`. |
-| Complete submission | Public GitHub repository, release ZIP, live benchmark page, E2E report/screenshots/MP4, and POIDH claim media/description. Wallet signature remains the owner's action. |
+| Complete submission | Public GitHub repository, release ZIP, live benchmark page, E2E report and MP4, and POIDH claim media/description. Wallet signature remains the owner's action. |
 
 ## Deliberate non-claims
 
